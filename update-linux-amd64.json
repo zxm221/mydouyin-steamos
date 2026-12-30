@@ -1,1 +1,8 @@
-{"version": "0.3.44-mdy.4", "date": "2026-12-30T01:32:23Z", "notes": ""، "url": "https://aka.doubaocdn.com/s/2DA4na2oZb", "size": 89898207, "signature": ""}
+{
+  "version": "0.3.44-mdy.4",
+  "date": "2026-12-30T01:32:23Z",
+  "notes": "本次本地包新增：影视剧集（MyTV）片源管理内置「TVboxorg 源清单」，一键导入 21 个公开 TVBox 源（王二小、俊哥、小盒子、小盒子4K、二月红、饭太硬、荐片等），推荐源排前、空状态页可直接导入、也可逐个删除；清单只做推荐，个别源可用性取决于上游维护方。其余为上游 0.3.44：YouTube 纯网页登录与直播聊天室、MyTVLive 央视与广东台直播、MyAcFun 与 MyWXRead 插件升级、MyLive 多平台登录与长播稳定性、标签页按模式独立、抖音小窗评论、红果与 B 站体验补齐、Linux 播放内核 DMA-BUF 零拷贝与 RK3588 硬解。",
+  "url": "https://aka.doubaocdn.com/s/2DA4na2oZb",
+  "size": 89898207,
+  "signature": "Wc9Gxw7HbnAkkJVEma6eguU9NRt3aC/36cl/F30zpq+DlomRBlrV05p/GpXxwZtT4Y+7yVLYX00JRRcDGzqWAQ=="
+}
