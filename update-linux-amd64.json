@@ -1,8 +1,8 @@
 {
-  "version": "0.3.44-mdy.5",
-  "date": "2026-12-30T02:32:00Z",
-  "notes": "本次本地包：应用内更新只认自建源——「更新线路」（GitHub 直连 / 各类国内镜像）整行移除，更新失败时的「手动下载」也不再指向官方下载页和第三方镜像，只剩「打开更新源」与「复制更新清单地址」；旧设置里存过的线路一律忽略，签名只认本机构建的公钥，所以官方包即使下载也装不上。同时保留上次的影视剧集（MyTV）内置「TVboxorg 源清单」，一键导入 21 个公开 TVBox 源。其余为上游 0.3.44：YouTube 纯网页登录与直播聊天室、MyTVLive 央视与广东台直播、MyAcFun 与 MyWXRead 插件升级、MyLive 多平台登录与长播稳定性、标签页按模式独立、抖音小窗评论、红果与 B 站体验补齐、Linux 播放内核 DMA-BUF 零拷贝与 RK3588 硬解。",
-  "url": "https://aka.doubaocdn.com/s/8fr7wITdH2",
-  "size": 89896409,
-  "signature": "rUEMvI1F208bGaxxFDxTAP2hM4vV1lqW1VyW/VVJabjNDzwol7P8p+mt12JbuTtVe6zNGa4lCaszsvS+HUzyDw=="
+  "version": "0.3.44-mdy.6",
+  "date": "2026-12-30T05:25:00Z",
+  "notes": "本次新增（上游 12-30 的 22 个提交，桌面端能感觉到的）：抖音双击视频可直接加入本地收藏（#1824）；抖音合集可逐集前进、点开就停在该集，作者主页能搜索其作品；B站视频分集常驻合集上方，线路全部超时会明确提示（#1831）；插件影视剧未上线的集数先灰显、也能越过继续播，声明 reader 的插件接入文字阅读器（#1832）；电视/遥控端抖音上下键可用、长按 OK 不再误播、返回键有卡片（#1836）；番茄书城分类新增「全部」（#1818）；红果「我的追剧/最近观看」标出上映时间、整份演员表可按账号打开作品；聚合直播发送抖音弹幕改走标签页自己的直播间（#1835）。本地改动不变：影视剧集内置「TVboxorg 源清单」，且应用内更新只认自建签名源（无「更新线路」、无官方下载页）。",
+  "url": "https://aka.doubaocdn.com/s/DxEXhvly5X",
+  "size": 89930318,
+  "signature": "6nl4WhTeStUGe5B/IUtbGOpAVYl/3S2GD7ATN+RbiyI/nEfyOn72e4VIaBMDQTmCkBAIa4yu1EvzIOewgjv6DQ=="
 }
